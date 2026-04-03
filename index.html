@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="navbar">
+            <h1>Binomial Calculator</h1>
+        </div>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Binomial Distribution</h2><br>
+            <form >
+                <label for="n">Number of Trials (n):</label><br>
+                <input type="number" id="n"><br><br>
+
+                <label for="x">Number of Success (x):</label><br>
+                <input type="number" id="x"><br><br>
+
+                <label for="p">Probability of Success (p):</label><br>
+                <input type="number"  id="p" step="0.01" min="0"><br><br>
+
+                <button id="btn">Calculate</button><br><br>
+                <div class="output">
+                    <p>PMF(X = x): <span id="pmf"></span></p><br>
+                    <p>CDF(X <= x): <span id="cdfend"></span></p><br>
+                    <p>CDF(X < x): <span id="cdfNend"></span></p><br>
+
+                </div>
+            </form>
+
+
+        </div>
+    </main>
+    
+
+    <footer>
+    <div class="footer-content">
+        <p>Made with ❤️ by <strong>Anshu Kumar</strong></p>
+    </div>
+    <div class="footer-bottom">
+        @ 2026 Anshu Kumar | Probability Calculator
+    </div>
+</footer>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
